@@ -1,3 +1,4 @@
+```
 ishertz@ishertz-VMware-Virtual-Platform:~/桌面/OneTeach/onetech$ npm install
 
 > node-sass@4.7.2 install /home/ishertz/桌面/OneTeach/onetech/node_modules/node-sass
@@ -1939,3 +1940,4 @@ added 1030 packages from 645 contributors and audited 1147 packages in 175.668s
 
 found 141 vulnerabilities (6 low, 49 moderate, 63 high, 23 critical)
   run `npm audit fix` to fix them, or `npm audit` for details
+```
